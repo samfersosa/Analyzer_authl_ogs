@@ -1,0 +1,11 @@
+Apr 25 10:00:01 server sshd[1234]: Failed password for root from 192.168.1.50 port 54321 ssh2
+Apr 25 10:00:05 server sshd[1234]: Failed password for root from 192.168.1.50 port 54325 ssh2
+Apr 25 10:00:10 server sshd[1234]: Failed password for root from 192.168.1.50 port 54330 ssh2
+Apr 25 10:00:15 server sshd[1234]: Failed password for root from 192.168.1.50 port 54335 ssh2
+Apr 25 10:00:20 server sshd[1234]: Failed password for root from 192.168.1.50 port 54340 ssh2
+Apr 25 10:00:25 server sshd[1234]: Failed password for root from 192.168.1.50 port 54345 ssh2
+Apr 25 10:05:00 server sshd[1235]: Failed password for invalid user admin from 45.55.10.12 port 33211 ssh2
+Apr 25 10:05:02 server sshd[1235]: Failed password for invalid user admin from 45.55.10.12 port 33215 ssh2
+Apr 25 10:10:00 server sshd[1236]: Accepted password for user_dev from 192.168.1.10 port 22211 ssh2
+Apr 25 10:15:00 server sshd[1237]: Failed password for guest from 10.0.0.5 port 12345 ssh2
+Apr 25 10:20:00 server sshd[1238]: Failed password for invalid user test_user from 185.190.20.1 port 44321 ssh2
